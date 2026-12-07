@@ -1,0 +1,14 @@
+&inpam
+  radius = 2.0     ! pellet radius [mm]
+  speed  = 500.0   ! [m/s]
+  freq   = 1.0     ! [Hz]
+  angle  = 180.0   ! launch point seen from the axis: 0 LFS, 90 top, 180 HFS [deg]
+  tilt   = 0.0     ! flight direction turned away from the axis, counter-clockwise [deg]
+  eff    = 1.0     ! fraction of deposited particles kept
+  frac_d = 0.5     ! deuterium fraction of the D-T ice
+  drift  = 1       ! 0 none, 1 HPI2 scaling, 2 Parks, 3 PRL ITER
+  update_plasma = 1  ! 1 the pellet sees the ne rise and Te drop it causes (OMFIT default), 0 fixed plasma
+  ntheta = 200     ! PAM poloidal points per flux surface
+  dt     = 0.01    ! PAM time step [ms]
+  cloud  = 8.0     ! cloud radius / pellet radius
+/

@@ -1,0 +1,5 @@
+# Mac: copy this whole folder to Perlmutter $SCRATCH/FASTRAN_Pellets.   bash push.sh   (bash push.sh -n only lists)
+# Nothing is deleted there. Not copied: the Mac binary (bin/) and results pulled back (results/runs, results/plots).
+ROOT=$(cd $(dirname $0)/../.. && pwd)
+rsync -av $1 --exclude=.git --exclude=.DS_Store --exclude=__pycache__ --exclude=/FASTRAN_Pellets/Pellet_Models/PELLET/bin \
+  --exclude=/FASTRAN_Pellets/FASTRAN/results/runs --exclude=/FASTRAN_Pellets/FASTRAN/results/plots --exclude='/FASTRAN_Pellets/FASTRAN/Pellet Tests/runs' --exclude='/FASTRAN_Pellets/FASTRAN/Pellet Tests/plots' --exclude='/FASTRAN_Pellets/FASTRAN/Login Tests/results' --exclude='/FASTRAN_Pellets/FASTRAN/Default_Runs/results' --exclude='/FASTRAN_Pellets/FASTRAN/1.1pre_Runs/results' --exclude='/FASTRAN_Pellets/FASTRAN/Full_Run_SAT0/results*' --exclude='/FASTRAN_Pellets/FASTRAN/Pellet_in/results' --exclude='/FASTRAN_Pellets/FASTRAN/H98_Pellets/results' --exclude='/FASTRAN_Pellets/FASTRAN/SAT0_Pellets/results*' --exclude='/FASTRAN_Pellets/FASTRAN/SAT0_Convergence/results' $ROOT perlmutter:/pscratch/sd/b/blakemc/

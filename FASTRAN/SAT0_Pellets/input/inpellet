@@ -1,0 +1,11 @@
+&inpellet
+  radius = 3.0     ! pellet radius [mm]
+  speed  = 500.0  ! pellet speed [m/s]
+  freq   = 1.0    ! pellets per second [Hz]
+  amu    = 2.5    ! mass number of the ice: 2 = D, 2.5 = D-T 50:50
+  angle  = 180.0  ! launch point seen from the magnetic axis [deg]: 0 LFS midplane, 90 top, 180 HFS midplane
+  tilt   = 0.0    ! flight direction turned away from the axis, counter-clockwise [deg]
+  k_pel  = 0      ! ablation model: 0 NGS (ORNL reference), 1 Milora, 2 NGPS, 3 Macaulay, 4 Kuteev, 5 Parks NGS, 6 Parks-Q
+  k_prl  = 1      ! 1 = PRL cloudlet drift, 0 = no drift (deposited where ablated)
+  ncplas = 200    ! PELLET radial cells
+/

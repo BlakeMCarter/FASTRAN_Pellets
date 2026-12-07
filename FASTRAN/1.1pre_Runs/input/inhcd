@@ -1,0 +1,13 @@
+&inhcd
+  ! UCR-P heating (ucrp_design.json); changed lines end in "! example1: <old>"
+  nsrc = 1  ! Number of H/CD systems
+  PE = 30.0
+  PI = 0.0   ! example1: 8.0
+  XMID = 0.0
+  XWID = 0.2   ! example1: 0.3
+
+  j0_seed = 0.0 ! Peak current density [MA/m^2]
+  x0_seed = 0.0 ! Center of Gaussian current profile 
+  drho_seed = 0.3 ! Width of Gaussian current profile 
+/
+

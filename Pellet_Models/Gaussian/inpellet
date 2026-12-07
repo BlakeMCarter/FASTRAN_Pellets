@@ -1,0 +1,6 @@
+&inpellet
+  npellet  = 1       ! number of Gaussians (lists below: one value each)
+  sn_total = 690.0   ! [1e19 /s]  total electron source; PAM's total for UCR-P 3 mm HFS 500 m/s 1 Hz
+  xmid     = 0.70    ! [rho]      centre; PAM's peak
+  xwid     = 0.10    ! [rho]      sigma
+/
